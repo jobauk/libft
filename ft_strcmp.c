@@ -6,7 +6,7 @@
 /*   By: jaukes <jaukes@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/20 16:13:01 by jaukes        #+#    #+#                 */
-/*   Updated: 2026/11/20 16:15:55 by jaukes        ########   odam.nl         */
+/*   Updated: 2026/11/28 22:08:13 by jaukes        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,6 +28,6 @@ int	ft_strcmp(const char *s1, const char *s2)
 	if (*us1 < *us2)
 		return (-1);
 	if (*us1 > *us2)
-		return (0);
+		return (1);
 	return (0);
 }
