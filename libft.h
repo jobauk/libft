@@ -6,7 +6,7 @@
 /*   By: jaukes <jaukes@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 10:39:54 by jaukes        #+#    #+#                 */
-/*   Updated: 2026/11/23 23:10:15 by jaukes        ########   odam.nl         */
+/*   Updated: 2026/11/29 00:20:37 by jaukes        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,6 +67,8 @@ int		ft_isprint(int c);
 int		ft_lstsize(t_list *lst);
 
 int		ft_memcmp(const void *s1, const void *s2, size_t n);
+
+int		ft_puts(const char *s);
 
 int		ft_strcmp(const char *s1, const char *s2);
 
