@@ -6,7 +6,7 @@
 /*   By: jaukes <jaukes@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 10:39:54 by jaukes        #+#    #+#                 */
-/*   Updated: 2026/11/29 00:20:37 by jaukes        ########   odam.nl         */
+/*   Updated: 2026/11/29 16:14:34 by jaukes        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -68,8 +68,6 @@ int		ft_lstsize(t_list *lst);
 
 int		ft_memcmp(const void *s1, const void *s2, size_t n);
 
-int		ft_puts(const char *s);
-
 int		ft_strcmp(const char *s1, const char *s2);
 
 int		ft_strncmp(const char *s1, const char *s2, size_t n);
@@ -116,11 +114,15 @@ void	ft_lstdelone(t_list *lst, void (*del)(void *));
 
 void	ft_lstiter(t_list *lst, void (*f)(void *));
 
+void	ft_putchar(char c);
+
 void	ft_putchar_fd(char c, int fd);
 
 void	ft_putendl_fd(char *s, int fd);
 
 void	ft_putnbr_fd(int n, int fd);
+
+void	ft_puts(const char *s);
 
 void	ft_putstr_fd(char *s, int fd);
 
