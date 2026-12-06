@@ -6,7 +6,7 @@
 /*   By: jaukes <jaukes@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 10:39:54 by jaukes        #+#    #+#                 */
-/*   Updated: 2026/11/29 16:14:34 by jaukes        ########   odam.nl         */
+/*   Updated: 2026/12/06 21:30:48 by jaukes        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,6 +51,8 @@ char	*ft_strtrim(char const *s1, char const *set);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
 
 char	*ft_strtok(char *s, const char *sep);
+
+int		ft_abs(int n);
 
 int		ft_atoi(const char *str);
 
