@@ -6,7 +6,7 @@
 /*   By: jaukes <jaukes@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 17:51:41 by jaukes        #+#    #+#                 */
-/*   Updated: 2026/11/25 20:45:33 by jaukes        ########   odam.nl         */
+/*   Updated: 2026/12/06 21:19:05 by jaukes        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,7 +53,7 @@ char	**ft_split(char const *s, char c)
 		if (!*s || *s != c)
 		{
 			s = ft_strchrnul(start, c);
-			arr[i] = ft_substr(start, 0, s - start);
+			arr[i] = ft_substr(start, 0, (size_t)(s - start));
 			if (!arr[i++])
 				return (arr_free(arr, i));
 		}

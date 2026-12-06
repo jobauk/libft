@@ -6,7 +6,7 @@
 /*   By: jaukes <jaukes@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 14:41:24 by jaukes        #+#    #+#                 */
-/*   Updated: 2026/11/11 21:38:25 by jaukes        ########   odam.nl         */
+/*   Updated: 2026/12/06 21:16:59 by jaukes        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 
 static int	calc_size(int n)
 {
-	size_t	size;
+	int	size;
 
 	size = 2;
 	if (n < 0)
@@ -45,13 +45,13 @@ char	*ft_itoa(int n)
 
 	is_neg = n < 0;
 	size = calc_size(n);
-	buf = malloc(size * sizeof(char));
+	buf = malloc((size_t)size * sizeof(char));
 	if (!buf)
 		return (buf);
 	buf[--size] = '\0';
 	while (size-- > is_neg)
 	{
-		buf[size] = ft_abs(n % 10) + '0';
+		buf[size] = (char)ft_abs(n % 10) + '0';
 		n /= 10;
 	}
 	if (is_neg)
