@@ -6,7 +6,7 @@
 /*   By: jaukes <jaukes@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 18:09:51 by jaukes        #+#    #+#                 */
-/*   Updated: 2026/09/30 13:14:44 by jaukes        ########   odam.nl         */
+/*   Updated: 2026/12/06 21:20:02 by jaukes        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		substr_len = min(substr_len - start, len);
 	else
 	{
-		start = substr_len;
+		start = (unsigned)substr_len;
 		substr_len = 0;
 	}
 	substr = (char *)malloc((substr_len + 1) * sizeof(char));

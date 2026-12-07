@@ -6,9 +6,11 @@
 /*   By: jaukes <jaukes@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/28 16:14:31 by jaukes        #+#    #+#                 */
-/*   Updated: 2026/12/07 13:11:15 by jaukes        ########   odam.nl         */
+/*   Updated: 2026/12/07 13:16:33 by jaukes        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isascii(int c)
 {

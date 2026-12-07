@@ -1,2 +1,2 @@
 CompileFlags:
-  Add: [-xc]
+  Add: [-xc, -Wall, -Wextra, -Werror, -Wpedantic, -Wcast-align, -Wconversion, -Wsign-conversion, -Wshadow-undef]
