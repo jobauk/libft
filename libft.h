@@ -6,7 +6,7 @@
 /*   By: jaukes <jaukes@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 10:39:54 by jaukes        #+#    #+#                 */
-/*   Updated: 2026/12/08 22:16:55 by jaukes        ########   odam.nl         */
+/*   Updated: 2026/12/09 12:58:22 by jaukes        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,6 +35,8 @@ char	*ft_itoa(int n);
 char	*ft_strchr(const char *s, int c);
 
 char	*ft_strdup(const char *s);
+
+char	*ft_strndup(const char *s, size_t n);
 
 char	*ft_strjoin(char const *s1, char const *s2);
 
@@ -85,6 +87,8 @@ size_t	ft_strlcat(char *dest, const char *src, size_t size);
 size_t	ft_strlcpy(char *dst, const char *src, size_t size);
 
 size_t	ft_strlen(const char *s);
+
+size_t	ft_strnlen(const char *s, size_t maxlen);
 
 size_t	ft_strspn(const char *s, const char *c);
 
